@@ -19,7 +19,7 @@
         "vue-template-compiler": "^2.5.9"
     },
     "dependencies": {
-        "axios": "^0.18.0",
+        "axios": "^1.13.5",
         "js-md5": "^0.7.3",
         "simkit-bootstrap-ui-kit": "^1.1.1",
         "vue": "^2.5.9",
